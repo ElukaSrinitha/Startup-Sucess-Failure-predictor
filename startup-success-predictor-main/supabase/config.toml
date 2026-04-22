@@ -1,0 +1,10 @@
+project_id = "rwywamqfkkihnqzyymiw"
+
+[functions.predict-startup]
+verify_jwt = false
+
+[functions.compare-startups]
+verify_jwt = false
+
+[functions.recommend-startups]
+verify_jwt = false
